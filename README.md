@@ -18,14 +18,14 @@ The browser calls `/api/analyze`, and the server calls Gemini. Resume text and t
 
 ## Prompt and scoring
 
-`lib/prompt.js` contains the role, task, format and rules. The baseline (v1) requests general feedback. The default (v2) adds two few-shot examples, explicit evidence and match criteria, and rules for truthful rewrites. Both are selectable under **Prompt settings**. **Print / Save PDF** exports the report through the browser.
+`lib/prompt.js` contains the role, task, format and rules. The baseline (v1) requests general feedback. v2 adds few-shot examples and explicit evidence and match criteria. The default (v3) labels grounded edits and suggestions that require future work. All three are selectable under **Prompt settings**. **Print / Save PDF** exports the report through the browser.
 
 Gemini returns JSON. The server checks that requirements appear in the posting and that supporting quotes appear in the resume. The estimated ATS match score weights required items twice as heavily as preferred items. Matched requirements get full credit and partial matches get half credit.
 
 ## Tests and evaluation
 
 - `npm test` covers output validation, score calculation, prompt selection and API error handling using mock responses.
-- `npm run evaluate -- v2` calls Gemini on five anonymized, paraphrased public resume samples. `npm run evaluate -- v1 v2` compares the prompt versions. The JSON report records score ranges and expected keyword statuses so you can review each result.
+- `npm run evaluate -- v3` calls Gemini on five anonymized, paraphrased public resume samples. `npm run evaluate -- v1 v2 v3` compares the prompt versions. The JSON report records score ranges and expected keyword statuses so you can review each result.
 - Read the suggested edits for specificity and check any rewritten bullet for invented skills or metrics. Take submission screenshots from a successful live run.
 
 The samples are linked individually in `evaluation/cases.json`. See `evaluation/README.md` for the review rubric.

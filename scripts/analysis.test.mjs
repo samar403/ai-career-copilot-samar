@@ -45,7 +45,8 @@ test('sends the key only in the upstream header and requests structured JSON', a
       return Response.json({candidates:[{finishReason:'STOP', content:{parts:[{thought:true,text:'ignore'}, {text:JSON.stringify(report)}]}}]});
     },
   });
-  assert.equal(result.prompt_version, 'v2');
+  assert.equal(result.prompt_version, 'v3');
+  assert.match(result.improvements[0].example, /^Verify before using: /);
   assert.equal(result.ats_score, 40);
 });
 

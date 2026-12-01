@@ -1,0 +1,544 @@
+{
+  "v1:mechanical-to-automation": {
+    "improvements": [
+      [
+        "Highlight Python experience in the context of automation or scripting if applicable.",
+        "Used Python to automate data processing for rocket telemetry or club projects."
+      ],
+      [
+        "Acknowledge any coursework or personal projects related to PLCs or controls.",
+        "Add relevant coursework like Mechatronics or PLC Programming."
+      ]
+    ],
+    "meta": "gemini-3.5-flash-lite · prompt v1",
+    "requirements": [
+      [
+        "SolidWorks · Missing",
+        "required"
+      ],
+      [
+        "Engineering change orders · Missing",
+        "required"
+      ],
+      [
+        "PLC programming · Missing",
+        "required"
+      ],
+      [
+        "Python automation · Missing",
+        "preferred"
+      ]
+    ],
+    "score": "0 / 100",
+    "status": "",
+    "visible": true
+  },
+  "v1:quant-to-data": {
+    "improvements": [
+      [
+        "Add any experience with SQL if used during your modeling or data extraction tasks.",
+        "Extracted and analyzed advertising bid data using SQL to build mathematical models."
+      ],
+      [
+        "Include any data visualization or dashboard tools used, such as Power BI, if applicable.",
+        "Created interactive dashboards in Power BI to track advertising auction bid performance."
+      ]
+    ],
+    "meta": "gemini-3.5-flash-lite · prompt v1",
+    "requirements": [
+      [
+        "quantitative modeling · Missing",
+        "required"
+      ],
+      [
+        "experimental design · Missing",
+        "required"
+      ],
+      [
+        "SQL · Missing",
+        "required"
+      ],
+      [
+        "Power BI · Missing",
+        "preferred"
+      ]
+    ],
+    "score": "0 / 100",
+    "status": "",
+    "visible": true
+  },
+  "v1:robotics-to-ml": {
+    "improvements": [
+      [
+        "Explicitly highlight computer vision terminology to better align with the job description.",
+        "Rephrase 'built an autonomous drone with Python, OpenCV and ROS' to 'developed computer vision models using Python and OpenCV for an autonomous drone'."
+      ],
+      [
+        "Emphasize model deployment or serving methods if any were used during the sentiment-analysis project.",
+        "Update the Flask project description to mention how the model was hosted or served."
+      ]
+    ],
+    "meta": "gemini-3.5-flash-lite · prompt v1",
+    "requirements": [
+      [
+        "Python · Missing",
+        "required"
+      ],
+      [
+        "PyTorch · Missing",
+        "required"
+      ],
+      [
+        "computer vision · Missing",
+        "required"
+      ],
+      [
+        "Kubernetes deployment · Missing",
+        "preferred"
+      ]
+    ],
+    "score": "0 / 100",
+    "status": "",
+    "visible": true
+  },
+  "v1:research-to-backend": {
+    "improvements": [
+      [
+        "Explicitly mention relational databases and PostgreSQL if any experience exists, or add it to coursework.",
+        "Integrated PostgreSQL databases for data persistence in Django web applications."
+      ],
+      [
+        "Highlight experience with automated testing alongside the Django curriculum.",
+        "Wrote automated unit and API tests for the Django web programming curriculum."
+      ]
+    ],
+    "meta": "gemini-3.5-flash-lite · prompt v1",
+    "requirements": [
+      [
+        "Django · Matched",
+        "required · “Developed a three-week web programming curriculum with Django.”"
+      ],
+      [
+        "search indexing · Missing",
+        "required"
+      ],
+      [
+        "PostgreSQL · Missing",
+        "required"
+      ],
+      [
+        "automated API tests · Missing",
+        "preferred"
+      ]
+    ],
+    "score": "29 / 100",
+    "status": "",
+    "visible": true
+  },
+  "v1:marketing-to-product": {
+    "improvements": [
+      [
+        "Highlight analytical tools used during coursework or the internship if any apply.",
+        "Mention any data analysis tools used to process the 500+ data points."
+      ],
+      [
+        "Reframe the marketing analyst intern experience to emphasize product and data metrics.",
+        "Emphasize quantitative insights derived from consumer surveys to align with product analytics."
+      ]
+    ],
+    "meta": "gemini-3.5-flash-lite · prompt v1",
+    "requirements": [
+      [
+        "survey research · Missing",
+        "required"
+      ],
+      [
+        "competitive analysis · Matched",
+        "required · “Researched profitability for a beverage in a foreign market using comparisons with similar brands.”"
+      ],
+      [
+        "Python · Missing",
+        "required"
+      ],
+      [
+        "SQL dashboards · Missing",
+        "preferred"
+      ]
+    ],
+    "score": "29 / 100",
+    "status": "",
+    "visible": true
+  },
+  "v2:mechanical-to-automation": {
+    "improvements": [
+      [
+        "Highlight your SolidWorks experience at the top of your experience section to emphasize your core CAD skills.",
+        "Used SolidWorks files to prepare change orders in Arena PLM for medical device manufacturing."
+      ],
+      [
+        "Clarify how you used Python in your coursework or personal projects to support the preferred automation requirement.",
+        "Applied Python scripts to automate repetitive engineering data processing tasks."
+      ],
+      [
+        "Add a basic PLC programming project or coursework mention if you gain exposure to it, or build a small simulator project.",
+        "Developed basic ladder logic programs and simulated PLC control for automated assembly."
+      ]
+    ],
+    "meta": "gemini-3.5-flash-lite · prompt v2",
+    "requirements": [
+      [
+        "SolidWorks · Matched",
+        "required · “used SolidWorks files”"
+      ],
+      [
+        "engineering change orders · Matched",
+        "required · “prepare change orders in Arena PLM”"
+      ],
+      [
+        "PLC programming · Missing",
+        "required"
+      ],
+      [
+        "Python automation · Partial match",
+        "preferred · “Lists Python and Java.”"
+      ]
+    ],
+    "score": "64 / 100",
+    "status": "",
+    "visible": true
+  },
+  "v2:quant-to-data": {
+    "improvements": [
+      [
+        "Highlight your data analysis skills by writing a practice SQL query to extract metrics from a database, then add the line only after completing the work.",
+        "Queried relational databases using SQL to extract and analyze bidding performance metrics."
+      ],
+      [
+        "Create a practice dashboard using Power BI to visualize your prediction-market data, then add this line only after completing the work.",
+        "Visualized experimental data trends using Power BI dashboards."
+      ],
+      [
+        "Move your quantitative modeling experience closer to the top to emphasize core competencies.",
+        "Built mathematical models for advertising auction bids and contributed to a 5% margin increase."
+      ]
+    ],
+    "meta": "gemini-3.5-flash-lite · prompt v2",
+    "requirements": [
+      [
+        "quantitative modeling · Matched",
+        "required · “Built mathematical models for advertising auction bids”"
+      ],
+      [
+        "experimental design · Matched",
+        "required · “Redesigned a prediction-market experiment”"
+      ],
+      [
+        "SQL · Missing",
+        "required"
+      ],
+      [
+        "Power BI · Missing",
+        "preferred"
+      ]
+    ],
+    "score": "57 / 100",
+    "status": "",
+    "visible": true
+  },
+  "v2:robotics-to-ml": {
+    "improvements": [
+      [
+        "Highlight your computer vision work explicitly by moving OpenCV to the front of your technical skills or project descriptions.",
+        "Implemented computer vision algorithms using OpenCV for autonomous drone navigation."
+      ],
+      [
+        "Containerize your Flask sentiment-analysis application and deploy it locally to prepare for a Kubernetes integration.",
+        "Containerized the sentiment-analysis application using Docker for deployment."
+      ]
+    ],
+    "meta": "gemini-3.5-flash-lite · prompt v2",
+    "requirements": [
+      [
+        "Python · Matched",
+        "required · “built an autonomous drone with Python”"
+      ],
+      [
+        "PyTorch · Matched",
+        "required · “Used PyTorch for reinforcement learning”"
+      ],
+      [
+        "computer vision · Matched",
+        "required · “built an autonomous drone with Python, OpenCV and ROS”"
+      ],
+      [
+        "Kubernetes deployment · Missing",
+        "preferred"
+      ]
+    ],
+    "score": "86 / 100",
+    "status": "",
+    "visible": true
+  },
+  "v2:research-to-backend": {
+    "improvements": [
+      [
+        "Add a PostgreSQL database integration to your Django project. Add this line only after completing the work.",
+        "Integrated PostgreSQL with Django to store and query student code submissions."
+      ],
+      [
+        "Implement search indexing in your search tool research project and document it. Add this line only after completing the work.",
+        "Configured search indexing for code submission feedback tools using Python."
+      ],
+      [
+        "Write automated API tests for your Django web programming curriculum or cloud interface. Add this line only after completing the work.",
+        "Wrote automated API tests for Django endpoints to ensure backend reliability."
+      ]
+    ],
+    "meta": "gemini-3.5-flash-lite · prompt v2",
+    "requirements": [
+      [
+        "Django · Matched",
+        "required · “Developed a three-week web programming curriculum with Django.”"
+      ],
+      [
+        "search indexing · Missing",
+        "required"
+      ],
+      [
+        "PostgreSQL · Missing",
+        "required"
+      ],
+      [
+        "automated API tests · Missing",
+        "preferred"
+      ]
+    ],
+    "score": "29 / 100",
+    "status": "",
+    "visible": true
+  },
+  "v2:marketing-to-product": {
+    "improvements": [
+      [
+        "Highlight your survey and data point experience more prominently to emphasize analytical capability.",
+        "Analyzed over 500 data points from consumer surveys and focus groups to identify profitability trends."
+      ],
+      [
+        "Try analyzing a public dataset using Python. Add this line only after completing the work.",
+        "Analyzed consumer survey datasets using Python and pandas."
+      ],
+      [
+        "Try building a basic data dashboard to address the SQL requirement. Add this line only after completing the work.",
+        "Built a SQL-backed dashboard to track key performance metrics."
+      ]
+    ],
+    "meta": "gemini-3.5-flash-lite · prompt v2",
+    "requirements": [
+      [
+        "survey research · Matched",
+        "required · “Ran focus groups and consumer surveys with more than 500 data points”"
+      ],
+      [
+        "competitive analysis · Matched",
+        "required · “researched profitability for a beverage in a foreign market using comparisons with similar brands”"
+      ],
+      [
+        "Python · Missing",
+        "required"
+      ],
+      [
+        "SQL dashboards · Missing",
+        "preferred"
+      ]
+    ],
+    "score": "57 / 100",
+    "status": "",
+    "visible": true
+  },
+  "v3:mechanical-to-automation": {
+    "improvements": [
+      [
+        "Highlight your SolidWorks experience closer to the top of your resume to emphasize its direct relevance to the internship.",
+        "Use now: Used SolidWorks files to prepare change orders in Arena PLM."
+      ],
+      [
+        "Create a personal project involving Python scripts and add this line to your resume only after completing the work.",
+        "After completing: Developed Python scripts to automate data collection for club projects."
+      ],
+      [
+        "Build a basic PLC simulation project and add this line to your resume only after completing the work.",
+        "After completing: Programmed a basic PLC controller for a simulated manufacturing assembly line."
+      ]
+    ],
+    "meta": "gemini-3.5-flash-lite · prompt v3",
+    "requirements": [
+      [
+        "SolidWorks · Matched",
+        "required · “used SolidWorks files to prepare change orders”"
+      ],
+      [
+        "engineering change orders · Matched",
+        "required · “prepare change orders in Arena PLM”"
+      ],
+      [
+        "PLC programming · Missing",
+        "required"
+      ],
+      [
+        "Python automation · Partial match",
+        "preferred · “Lists Python and Java.”"
+      ]
+    ],
+    "score": "64 / 100",
+    "status": "",
+    "visible": true
+  },
+  "v3:quant-to-data": {
+    "improvements": [
+      [
+        "Highlight your quantitative modeling work by moving it to the top of your experience.",
+        "Use now: Built mathematical models for advertising auction bids and contributed to a 5% margin increase."
+      ],
+      [
+        "Add a SQL practice project and include this line only after completing the work.",
+        "After completing: Queried relational databases with SQL to extract auction bid metrics."
+      ],
+      [
+        "Add a Power BI practice project and include this line only after completing the work.",
+        "After completing: Visualized prediction-market experiment data using Power BI dashboards."
+      ]
+    ],
+    "meta": "gemini-3.5-flash-lite · prompt v3",
+    "requirements": [
+      [
+        "quantitative modeling · Matched",
+        "required · “Built mathematical models for advertising auction bids”"
+      ],
+      [
+        "experimental design · Matched",
+        "required · “Redesigned a prediction-market experiment”"
+      ],
+      [
+        "SQL · Missing",
+        "required"
+      ],
+      [
+        "Power BI · Missing",
+        "preferred"
+      ]
+    ],
+    "score": "57 / 100",
+    "status": "",
+    "visible": true
+  },
+  "v3:robotics-to-ml": {
+    "improvements": [
+      [
+        "Rephrase your drone project to emphasize the computer vision aspect using exact terms from your experience.",
+        "Use now: Built an autonomous drone with Python, OpenCV, and ROS."
+      ],
+      [
+        "Deploy a small application using Kubernetes and add this line to your resume only after completing the work.",
+        "After completing: Deployed a sentiment-analysis project using Python, pandas, Flask, and Kubernetes."
+      ]
+    ],
+    "meta": "gemini-3.5-flash-lite · prompt v3",
+    "requirements": [
+      [
+        "Python · Matched",
+        "required · “built an autonomous drone with Python, OpenCV and ROS.”"
+      ],
+      [
+        "PyTorch · Matched",
+        "required · “Used PyTorch for reinforcement learning”"
+      ],
+      [
+        "computer vision · Matched",
+        "required · “built an autonomous drone with Python, OpenCV and ROS.”"
+      ],
+      [
+        "Kubernetes deployment · Missing",
+        "preferred"
+      ]
+    ],
+    "score": "86 / 100",
+    "status": "",
+    "visible": true
+  },
+  "v3:research-to-backend": {
+    "improvements": [
+      [
+        "Highlight your Django curriculum work to emphasize backend development experience.",
+        "Use now: Developed a three-week web programming curriculum with Django."
+      ],
+      [
+        "Build a small project implementing search indexing and add this line only after doing the work.",
+        "After completing: Built a search indexing feature to sort and retrieve code submissions."
+      ],
+      [
+        "Connect a PostgreSQL database to a practice project and add this line only after doing the work.",
+        "After completing: Integrated PostgreSQL to store and manage user data."
+      ]
+    ],
+    "meta": "gemini-3.5-flash-lite · prompt v3",
+    "requirements": [
+      [
+        "Django · Matched",
+        "required · “Developed a three-week web programming curriculum with Django.”"
+      ],
+      [
+        "search indexing · Missing",
+        "required"
+      ],
+      [
+        "PostgreSQL · Missing",
+        "required"
+      ],
+      [
+        "automated API tests · Missing",
+        "preferred"
+      ]
+    ],
+    "score": "29 / 100",
+    "status": "",
+    "visible": true
+  },
+  "v3:marketing-to-product": {
+    "improvements": [
+      [
+        "Use now to highlight your survey research metrics more clearly.",
+        "Use now: Ran focus groups and consumer surveys with more than 500 data points."
+      ],
+      [
+        "Add this project after building a Python script to process survey data.",
+        "After completing: Analyzed survey datasets using Python to extract consumer insights."
+      ],
+      [
+        "Add this project after building a SQL dashboard for market data.",
+        "After completing: Built a SQL dashboard to track profitability metrics."
+      ]
+    ],
+    "meta": "gemini-3.5-flash-lite · prompt v3",
+    "requirements": [
+      [
+        "survey research · Matched",
+        "required · “Ran focus groups and consumer surveys with more than 500 data points”"
+      ],
+      [
+        "competitive analysis · Matched",
+        "required · “researched profitability for a beverage in a foreign market using comparisons with similar brands”"
+      ],
+      [
+        "Python · Missing",
+        "required"
+      ],
+      [
+        "SQL dashboards · Missing",
+        "preferred"
+      ]
+    ],
+    "score": "57 / 100",
+    "status": "",
+    "visible": true
+  }
+}

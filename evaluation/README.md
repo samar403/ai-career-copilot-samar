@@ -23,4 +23,4 @@ The five cases are redacted paraphrases of resumes published by MIT and Harvard 
 3. Verify each edit identifies a specific line or section, and each rewrite preserves the candidate's facts.
 4. Compare v1 and v2 failures and update this file with observed changes only. Save a screenshot of the strongest live result.
 
-Actual model outputs require a configured Gemini key. Mock tests establish software behavior only.
+See [live evaluation results](RESULTS.md) for the recorded runs and the changes made after reviewing them.

@@ -4,7 +4,7 @@ import {PROMPTS} from '../lib/prompt.js';
 
 const versions = process.argv.slice(2);
 if (!versions.length || versions.some(version => !Object.hasOwn(PROMPTS, version))) {
-  console.error('Usage: npm run evaluate -- v2  (or v1 v2 to compare)');
+  console.error('Usage: npm run evaluate -- v3  (or v1 v2 v3 to compare)');
   process.exit(1);
 }
 if (!process.env.GEMINI_API_KEY?.trim()) {
