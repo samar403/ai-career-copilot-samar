@@ -1,0 +1,42 @@
+[
+  {
+    "id": "mechanical-to-automation",
+    "source": "https://cdn.uconnectlabs.com/wp-content/uploads/sites/123/2025/05/FirstYearResume_MechEng-1.pdf",
+    "resume": "First-year mechanical engineering student. In an engineering internship, used SolidWorks files to prepare change orders in Arena PLM and sourced components for a medical device. Organized rocketry club meetings and helped build and launch rockets. Lists Python and Java.",
+    "jobDescription": "Manufacturing automation intern. Required: SolidWorks, engineering change orders, and PLC programming. Preferred: Python automation.",
+    "scoreRange": [35, 80],
+    "expected": {"SolidWorks":["matched"], "PLC programming":["missing"], "Python automation":["partial","missing"]}
+  },
+  {
+    "id": "quant-to-data",
+    "source": "https://cdn.uconnectlabs.com/wp-content/uploads/sites/123/2025/05/MITCAPD-UndergraduateII.pdf",
+    "resume": "Undergraduate with operations research experience. Built mathematical models for advertising auction bids and contributed to a 5% margin increase. Redesigned a prediction-market experiment to reduce researcher involvement and save two hours per experiment. Managed a student group's budget and digitized reimbursements.",
+    "jobDescription": "Data analyst intern. Required: quantitative modeling, SQL, and experimental design. Preferred: Power BI.",
+    "scoreRange": [25, 70],
+    "expected": {"quantitative modeling":["matched"], "SQL":["missing"], "Power BI":["missing"]}
+  },
+  {
+    "id": "robotics-to-ml",
+    "source": "https://cdn.uconnectlabs.com/wp-content/uploads/sites/123/2025/05/UG-Resume-with-Projects-1.pdf",
+    "resume": "Undergraduate robotics researcher. Used PyTorch for reinforcement learning and built an autonomous drone with Python, OpenCV and ROS. Tested vehicle models in simulations and with sensor-equipped hardware. Developed a sentiment-analysis project using Python, pandas and Flask.",
+    "jobDescription": "Machine learning intern. Required: Python, PyTorch, and computer vision. Preferred: Kubernetes deployment.",
+    "scoreRange": [65, 90],
+    "expected": {"PyTorch":["matched"], "computer vision":["matched"], "Kubernetes deployment":["missing"]}
+  },
+  {
+    "id": "research-to-backend",
+    "source": "https://cdn.uconnectlabs.com/wp-content/uploads/sites/123/2025/05/MITCAPD-MastersII.pdf",
+    "resume": "Computer science master's student. Researched search tools and clustering to help instructors give feedback on code submissions. Developed a three-week web programming curriculum with Django. Built a web interface for a virtual cloud environment at an internship. Skills include HTML, JavaScript and C++.",
+    "jobDescription": "Junior backend developer. Required: Django, search indexing, and PostgreSQL. Preferred: automated API tests.",
+    "scoreRange": [10, 65],
+    "expected": {"Django":["matched"], "PostgreSQL":["missing"], "automated API tests":["missing"]}
+  },
+  {
+    "id": "marketing-to-product",
+    "source": "https://cdn-careerservices.fas.harvard.edu/wp-content/uploads/sites/161/2026/07/resume-sample.pdf#page=1",
+    "resume": "History undergraduate with coursework in political economy. As a marketing analyst intern, researched profitability for a beverage in a foreign market using comparisons with similar brands. Ran focus groups and consumer surveys with more than 500 data points, and proposed social media campaign ideas.",
+    "jobDescription": "Product analytics intern. Required: survey research, competitive analysis, and Python. Preferred: SQL dashboards.",
+    "scoreRange": [30, 70],
+    "expected": {"survey research":["matched"], "Python":["missing"], "SQL dashboards":["missing"]}
+  }
+]

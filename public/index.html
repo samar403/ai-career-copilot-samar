@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compare your resume with a job description and get evidence-based feedback for early-career tech roles.">
+  <title>RoleFit — AI Career Copilot</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="shell top-inner">
+      <a class="brand" href="./"><span class="brand-icon" aria-hidden="true">R</span> RoleFit</a>
+      <span class="top-context">AI Career Copilot</span>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="hero" aria-labelledby="title">
+      <p class="eyebrow">FOR STUDENTS & EARLY-CAREER TECH APPLICANTS</p>
+      <h1 id="title">See how your resume<br> fits <em>the role.</em></h1>
+      <p>Compare your experience with a specific job posting. Find the skills you already show, the gaps to address, and the best edits to make before you apply.</p>
+    </section>
+    <div class="workspace">
+      <section class="card input-card" aria-labelledby="input-title">
+        <div class="card-head">
+          <h2 id="input-title">Your application</h2>
+          <button id="sample" class="quiet" type="button">Try a sample</button>
+        </div>
+        <form id="analysis">
+          <div class="label-row"><label for="resume">Resume</label><span id="resume-count">0 / 18,000</span></div>
+          <textarea id="resume" rows="6" minlength="30" maxlength="18000" required placeholder="Paste your resume text here…"></textarea>
+          <div class="label-row job-label"><label for="job">Job description</label><span id="job-count">0 / 12,000</span></div>
+          <textarea id="job" rows="6" minlength="30" maxlength="12000" required placeholder="Paste the job description here…"></textarea>
+          <div class="action-row">
+            <button id="analyze" class="primary" type="submit">Analyze resume <span aria-hidden="true">↗</span></button>
+            <button id="clear" class="quiet" type="button">Clear</button>
+          </div>
+          <details>
+            <summary>Prompt settings</summary>
+            <label for="version">Prompt version</label>
+            <select id="version"><option value="v2">v2 · Evidence-based (default)</option><option value="v1">v1 · Baseline</option></select>
+          </details>
+          <p class="fine">Live analysis sends both fields to Google Gemini. Remove names, contact details, and private information before analyzing.</p>
+        </form>
+      </section>
+      <section class="card output-card" aria-labelledby="result-title">
+        <div class="card-head"><h2 id="result-title" tabindex="-1">Fit report</h2><button id="print" class="quiet" type="button" hidden>Print / Save PDF</button></div>
+        <div id="status" class="status" role="status">Your report will appear here.</div>
+        <div id="empty" aria-hidden="true">
+          <div class="report-graphic"><span></span><span></span><span></span></div>
+        </div>
+        <div id="result" hidden>
+          <div class="meter-box">
+            <div><p class="score-label">Estimated role match</p><strong id="score"></strong></div>
+            <meter id="meter" min="0" max="100" low="40" high="75" optimum="100" aria-label="Estimated role match"></meter>
+            <span class="fine" id="meta"></span>
+          </div>
+          <p id="summary"></p>
+          <h3>Requirements and evidence</h3>
+          <ul id="requirements" class="results-list"></ul>
+          <h3>Resume edits</h3>
+          <ol id="improvements" class="results-list"></ol>
+          <p class="fine">The score estimates coverage of the listed requirements. Employers may use different hiring criteria.</p>
+        </div>
+      </section>
+    </div>
+    <footer>RoleFit by Samar Dhameliya</footer>
+  </main>
+</body>
+</html>
